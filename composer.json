@@ -1,0 +1,63 @@
+{
+    "name": "coinvoy/laravel",
+    "description": "Accept Bitcoin and crypto payments in Laravel with Coinvoy: non-custodial, paid straight to your own wallets. Blade checkout components, signed webhooks and a Blade dashboard.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "crypto", "payments", "bitcoin", "usdt", "usdc", "ethereum", "non-custodial", "coinvoy"],
+    "homepage": "https://github.com/AsianManiac/coinvoy-laravel",
+    "support": {
+        "issues": "https://github.com/AsianManiac/coinvoy-laravel/issues",
+        "source": "https://github.com/AsianManiac/coinvoy-laravel"
+    },
+    "suggest": {
+        "ext-gmp": "Needed to accept Bitcoin (derives and checks your wallet's receive addresses)."
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "ext-sodium": "*",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/view": "^11.0|^12.0|^13.0",
+        "illuminate/mail": "^11.0|^12.0|^13.0",
+        "kornrunner/keccak": "^1.1"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "pestphp/pest": "^3.0|^4.0",
+        "pestphp/pest-plugin-laravel": "^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Coinvoy\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Coinvoy\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Coinvoy\\Laravel\\CoinvoyServiceProvider"
+            ],
+            "aliases": {
+                "Coinvoy": "Coinvoy\\Laravel\\Facades\\Coinvoy"
+            }
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
