@@ -3,7 +3,7 @@
 [![Tests](https://github.com/AsianManiac/coinvoy-laravel/actions/workflows/tests.yml/badge.svg)](https://github.com/AsianManiac/coinvoy-laravel/actions/workflows/tests.yml)
 [![Latest version](https://img.shields.io/github/v/tag/AsianManiac/coinvoy-laravel?label=version)](https://github.com/AsianManiac/coinvoy-laravel/tags)
 ![PHP 8.2+](https://img.shields.io/badge/PHP-8.2%2B-777bb4)
-![Laravel 11–13](https://img.shields.io/badge/Laravel-11%E2%80%9313-ff2d20)
+![Laravel 12–13](https://img.shields.io/badge/Laravel-12%E2%80%9313-ff2d20)
 ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
 Accept Bitcoin and crypto payments that go **straight to your own wallet**. Customers pay into a
@@ -17,7 +17,7 @@ your server before a customer sees it.
 * Signed webhooks (Ed25519), stored and de-duplicated, with Laravel events
 * "Payment received" emails for the customer and for you
 * Bitcoin straight into your own wallet from its zpub/xpub, every address re-derived and checked
-* Laravel 11, 12 and 13 · PHP 8.2+ (needs `ext-sodium`; `ext-gmp` only for Bitcoin)
+* Laravel 12 and 13 · PHP 8.2+ (needs `ext-sodium`; `ext-gmp` only for Bitcoin)
 
 ## Install
 
@@ -207,7 +207,7 @@ php artisan vendor:publish --tag=coinvoy-config
 composer install && vendor/bin/pest
 ```
 
-CI runs the suite on PHP 8.2–8.4 against Laravel 11, 12 and 13.
+CI runs the suite on PHP 8.2–8.4 against Laravel 12 and 13.
 
 ## Versioning
 

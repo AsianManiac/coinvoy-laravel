@@ -11,6 +11,7 @@ All notable changes to `coinvoy/laravel`. The format follows [Keep a Changelog](
 - BIP21 (`bitcoin:`) wallet links and QR codes.
 
 ### Changed
+- Requires Laravel 12 or 13. Laravel 11 is end-of-life, and Composer blocks its releases over published security advisories.
 - `COINVOY_API_URL` is optional: the built-in gateway address is used when it is not set.
 
 ## [1.0.0] - 2026-12-09
